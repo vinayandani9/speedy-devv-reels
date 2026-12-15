@@ -1,0 +1,162 @@
+{
+ "_about": "Look and timing values measured from his reels. Set your own accent here. The engine reads this file; a new topic only writes reel.json.",
+ "fps": 30,
+ "w": 1080,
+ "h": 1920,
+ "bg": {
+  "inner": "#0b1c1c",
+  "mid": "#081515",
+  "outer": "#050a0a",
+  "stars": 46,
+  "star_drift_px": 40,
+  "star_r": [
+   1,
+   1.5,
+   2
+  ]
+ },
+ "accent": "#e8a06a",
+ "accent_fill": "rgba(232,160,106,0.22)",
+ "white": "#ecece8",
+ "grey": "#71716f",
+ "label_grey": "#8a8f8f",
+ "dim": "#5d6464",
+ "cap": {
+  "font": "Figtree",
+  "size": 71.5,
+  "weight": 800,
+  "ls": -0.5,
+  "sy": 1.06,
+  "lh": 80,
+  "past_weight": 500,
+  "past_ls": 0.1,
+  "base": [
+   383,
+   461
+  ],
+  "one_line_dy": -6,
+  "asc": 57,
+  "lead_frames": -3,
+  "faint_opacity": 0.35,
+  "faint_blur": 4,
+  "box_bw": 3.5,
+  "box_px": 12,
+  "box_inset": "2px 0 -2px 0",
+  "handle_d": 22,
+  "handle_ring": 3,
+  "box_on_after": 8,
+  "box_len": 11,
+  "box_min": 5,
+  "blank_frames": 2,
+  "max_words": 6,
+  "pause_break": 0.3,
+  "line_chars": 19,
+  "max_line_px": 960,
+  "line_dy": [
+   -6,
+   -2
+  ],
+  "ink_ref": {
+   "_about": "Look and timing values measured from his reels. Set your own accent here. The engine reads this file; a new topic only writes reel.json.",
+   "line1": 1,
+   "line2": 5,
+   "one": 5
+  },
+  "_lead_about": "word appear frame = Whisper start x 30 + 3 (his median over 217 fitted words of DeyusrQMOmi, measured 2026-12-11; p25 +1.4, p75 +7). The handoff's 'start - 4' was 7 frames early."
+ },
+ "label": {
+  "font": "JetBrains Mono",
+  "size": 22,
+  "ls": 3,
+  "weight": 500
+ },
+ "pill": {
+  "y": 84,
+  "size": 24,
+  "pad": "10px 22px",
+  "border": "1.5px solid rgba(236,236,232,0.55)",
+  "bg": "rgba(10,14,14,0.85)"
+ },
+ "slots": {
+  "main": {
+   "x": 120,
+   "y": 540,
+   "w": 840,
+   "h": 860
+  },
+  "lower": {
+   "y": 1480
+  },
+  "centre_y": 980
+ },
+ "panel": {
+  "radius": 28,
+  "border": "1.5px solid rgba(120,120,120,0.45)",
+  "streak_w": 520
+ },
+ "counter": {
+  "w": 364,
+  "h": 182,
+  "bw": 3,
+  "radius": 20,
+  "digit_size": 122,
+  "suffix_size": 84,
+  "bg": "#0d0f0f",
+  "under_size": 35,
+  "under_weight": 700,
+  "under_color": "#b9bcbc",
+  "roll_ease_share": 0.45,
+  "min_roll_frames": 12,
+  "max_roll_frames": 34
+ },
+ "enter": {
+  "frames": 9,
+  "dy": 87,
+  "_about": "Look and timing values measured from his reels. Set your own accent here. The engine reads this file; a new topic only writes reel.json."
+ },
+ "camera": {
+  "punch_scale": 1.04,
+  "punch_in": 2,
+  "punch_out": 6,
+  "pullback_ratio": 0.85,
+  "pullback_frames": 14,
+  "whip_px": 48,
+  "whip_frames": 8,
+  "whip_px_range": [
+   24,
+   68
+  ],
+  "whip_frames_range": [
+   3,
+   14
+  ],
+  "drift_scale": 1.08,
+  "drift_y": -36,
+  "station_step": 1920,
+  "push_frames": 12,
+  "push_frames_range": [
+   6,
+   25
+  ],
+  "push_blur": 4,
+  "drift_rate": 0.4,
+  "drift_rate_max": 0.9,
+  "_drift_about": "slow camera drift during holds: content grows from y 510 and moves down, px per frame; his slow push is 65 px over 72 frames = 0.9 px/frame (Dgk3SogIWf_). Anchored under the captions since 2026-12-11 (test 2: the panel rose over caption line 2)."
+ },
+ "sfx": {
+  "min_gap": 2.0,
+  "gain_db": {
+   "tick": -24,
+   "pop": -26,
+   "whoosh": -28,
+   "send": -22,
+   "faint": -34
+  },
+  "lufs": -14,
+  "tp": -1.5
+ },
+ "cta": {
+  "hold_min": 1.5
+ },
+ "tail_s": 1.1
+}
